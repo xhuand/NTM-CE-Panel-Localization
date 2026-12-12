@@ -1,0 +1,27 @@
+# 构建产物
+build/
+out/
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Python
+__pycache__/
+*.pyc
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 本地测试脚本 / 临时文件
+smoke*_out.txt
+smoke*_err.txt
+*.bak
+*.disabled
